@@ -1,5 +1,7 @@
 # officegrep
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-asgoresmilelong-officegrep-abcfb1c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-asgoresmilelong-officegrep-abcfb1c0)
+
 [English](README.md) | 中文
 
 **让 agent 搜得进 Word / PPT / Excel / PDF。** grep 看不见这些文件里的字，`officegrep` 把它们抽成文本块、建本地 SQLite 全文索引，再通过 MCP 交给任意 agent。
