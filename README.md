@@ -4,6 +4,8 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![MCP](https://img.shields.io/badge/MCP-server-8A2BE2.svg)](https://modelcontextprotocol.io)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-asgoresmilelong-officegrep-abcfb1c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-asgoresmilelong-officegrep-abcfb1c0)
+
 
 **Full-text search inside Word, PowerPoint, Excel and PDF — for agents.**
 
